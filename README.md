@@ -31,6 +31,8 @@ flowchart LR
 | [`nexus`](https://github.com/xdlkc/nexus) | Event-driven, dual-engine Super-Agent control plane (`Gate -> Jev -> Router`) in Rust + React/TypeScript, orchestrating isolated Git worktree workers (`codex`, `claude-code`, `pi-native`, `pi-rpc`, `opencode`) across IM and GitHub. |
 | [`loom`](https://github.com/xdlkc/loom) | Local-only unified Rust model gateway (`127.0.0.1:4319`) for OpenAI & Anthropic APIs with loopback observability console (`127.0.0.1:4320`), client config sync, and zero Python/Node runtime dependencies. |
 | [`trestle`](https://github.com/xdlkc/trestle) | **Trestle (栈架)** — Local-first Rust workbench (`wb`) separating task lineage, handoff briefs, read-only Git observations, and receipt-driven delivery verification from external codebases. |
+| [`shuttle`](https://github.com/xdlkc/shuttle) | Standalone local-first Rust background daemon polling GitHub Issues/PRs via `gh`, dispatching local coding agents (`pi`, `codex`, `opencode2`, `antigravity`, `grok`) through a recoverable queue, and publishing draft PRs via Git Data API. |
+| [`harness-swarm`](https://github.com/xdlkc/harness-swarm) | CLI (`hs`) and Codex plugin (Skill + MCP) dispatching 9 coding harnesses into isolated Git worktrees with cross-harness session history and unified global rules/skills symlinking. |
 
 ### 2. Local-First Native Apps & Browser Extensions
 
@@ -39,6 +41,7 @@ flowchart LR
 | [`verba`](https://github.com/xdlkc/verba) | **Verba (言辞)** — Native macOS bilingual live subtitles (CoreAudio Process Tap + on-device speech recognition), structured meeting notes with fishbone diagrams, pinyin search & Obsidian sync via Rust + Loom. |
 | [`gloss`](https://github.com/xdlkc/gloss) | **Gloss (眉批)** — Lightweight Manifest V3 browser extension for layout-preserving bilingual webpage translation and a streaming AI reading, vision & writing sidebar. |
 | [`vestige`](https://github.com/xdlkc/vestige) | **Vestige (余痕)** — Native macOS menu bar clipboard history manager (`Swift`/`AppKit`) with global hotkey recall, fuzzy search, type filters, SQLite persistence & direct paste. |
+| [`stillpin`](https://github.com/xdlkc/stillpin) | Local-first native macOS region capture, irreversible flattened annotation, and floating image pin utility built in `Swift`/`AppKit` + `ScreenCaptureKit` (Universal `arm64`/`x86_64`, zero dependencies). |
 | [`scribeleaf`](https://github.com/xdlkc/scribeleaf) | Native macOS Markdown editor (`AppKit` + `WKWebView` + `CodeMirror 6`) for live preview, tables, themes, and PDF/PNG/Pandoc export. |
 | [`mini-codex`](https://github.com/xdlkc/mini-codex) | Rust Codex CLI, `ratatui` TUI, and native macOS desktop workspace (`tao` + `wry`) supporting Responses API, worktrees, PTY terminal, MCP & SSH remote agents. |
 
@@ -62,6 +65,7 @@ flowchart LR
 | [`skills-manager`](https://github.com/xdlkc/skills-manager) | TypeScript CLI for installing, listing, and uninstalling AI CLI skills across Claude Code and OpenCode with `.source.json` Git provenance. |
 | [`AgentForge`](https://github.com/xdlkc/AgentForge) | Agent Skills package implementing Spec-Driven Development (SDD): six-phase workflow, EARS templates, and spec scaffolding/validation scripts. |
 | [`evan-llm-wiki`](https://github.com/xdlkc/evan-llm-wiki) | Generic queue-driven toolkit for agent-maintained Markdown LLM wikis using `codex exec` and plain-file queue state. |
+| [`sillage`](https://github.com/xdlkc/sillage) | Zero-dependency Python CLI for text-only model fingerprinting (character n-gram TF-IDF) and SHA-256 committed blind model-family identification across unified LLM gateways. |
 | [`uncle-bob-harness`](https://github.com/xdlkc/uncle-bob-harness) | Out-of-tree DeepSeek Harness TypeScript FSM bundle (`Specifier -> Coder -> Cleaner -> Hardener -> QA`) enforced by deterministic host gates. |
 | [`deepseek-harness-explained`](https://github.com/xdlkc/deepseek-harness-explained) | Evidence-backed architectural teardown of DeepSeek Harness (Cordis runtime, Session Event Log, commit evolution) with keyless session replay. |
 | [`rock-marketplace`](https://github.com/xdlkc/rock-marketplace) · [`rock-agents`](https://github.com/xdlkc/rock-agents) · [`rock-cli-skills`](https://github.com/xdlkc/rock-cli-skills) | Modular Claude Code plugin marketplace, `rock.sdk.agent` debugging plugins, and standalone `rockcli` skills for ROCK sandboxes and Harbor benchmarks. |

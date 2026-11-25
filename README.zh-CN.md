@@ -31,6 +31,8 @@ flowchart LR
 | [`nexus`](https://github.com/xdlkc/nexus) | 事件驱动、双核路由（`Gate -> Jev -> Router`）的 Super-Agent 控制面（Rust + React/TypeScript），以独立身份沙箱与 Git Worktree 并发调度多态 Worker（`codex`、`claude-code`、`pi-native`、`pi-rpc`、`opencode`）。 |
 | [`loom`](https://github.com/xdlkc/loom) | 本机专用的纯 Rust 模型统一网关（`127.0.0.1:4319`）与回环可观测管控台（`127.0.0.1:4320`），兼容 OpenAI / Anthropic 协议与多客户端配置同步，零 Python / Node.js 运行时依赖。 |
 | [`trestle`](https://github.com/xdlkc/trestle) | **Trestle（栈架）** — 本地优先的 Rust 个人工作台（`wb`），将任务登记、秒级交接简报、只读 Git 观察与回执驱动交付核验与外部源码仓库彻底解耦。 |
+| [`shuttle`](https://github.com/xdlkc/shuttle) | 独立的本地优先 Rust 后台服务，通过 `gh` 轮询 GitHub Issue/PR，经可恢复队列调度本机编程 Agent（`pi`、`codex`、`opencode2`、`antigravity`、`grok`）并通过 Git Data API 发布草稿 PR。 |
+| [`harness-swarm`](https://github.com/xdlkc/harness-swarm) | CLI（`hs`）与 Codex 插件（Skill + MCP），将 9 款主流编程 Harness 调度至独立 Git worktree 执行，支持跨 Harness 会话检索与全局规则/Skill 软链管理。 |
 
 ### 2. 本地优先原生应用与浏览器扩展
 
@@ -39,6 +41,7 @@ flowchart LR
 | [`verba`](https://github.com/xdlkc/verba) | **言辞（Verba）** — 基于 Rust + Loom 的原生 macOS 实时双语字幕、鱼骨图会议纪要、拼音音近检索与 Obsidian 同步工具（CoreAudio Process Tap + 设备端语音识别）。 |
 | [`gloss`](https://github.com/xdlkc/gloss) | **眉批（Gloss）** — 轻量级 Manifest V3 浏览器扩展，支持不破排版的双语对照翻译与流式思考 AI 阅读、识图、写作侧边栏。 |
 | [`vestige`](https://github.com/xdlkc/vestige) | **余痕（Vestige）** — 原生 macOS 菜单栏剪贴板历史工具（`Swift`/`AppKit`），支持全局热键唤出、模糊搜索、类型筛选、SQLite 持久化与回车直贴。 |
+| [`stillpin`](https://github.com/xdlkc/stillpin) | 本地优先的原生 macOS 区域截图、不可逆平铺打码标注与悬浮贴图工具（`Swift`/`AppKit` + `ScreenCaptureKit`，Universal `arm64`/`x86_64`，零第三方依赖）。 |
 | [`scribeleaf`](https://github.com/xdlkc/scribeleaf) | 基于 `AppKit` + `WKWebView` + `CodeMirror 6` 的原生 macOS Markdown 编辑器，支持实时预览、表格、主题与 PDF/PNG/Pandoc 多格式导出。 |
 | [`mini-codex`](https://github.com/xdlkc/mini-codex) | 基于 Rust 实现的 Codex CLI、`ratatui` TUI 与原生 macOS 桌面工作区（`tao` + `wry`），支持 Responses API、Worktree、PTY 终端、MCP 与 SSH 远程代理。 |
 
@@ -62,6 +65,7 @@ flowchart LR
 | [`skills-manager`](https://github.com/xdlkc/skills-manager) | 基于 TypeScript 的 CLI 工具，用于跨 Claude Code 与 OpenCode 安装、列举、卸载技能并记录 `.source.json` Git 溯源。 |
 | [`AgentForge`](https://github.com/xdlkc/AgentForge) | 落地规约驱动开发（SDD）的 Agent Skills 工具包，提供六阶段工作流、EARS 需求模板与规约生成/校验脚本。 |
 | [`evan-llm-wiki`](https://github.com/xdlkc/evan-llm-wiki) | 基于 `codex exec` 与纯文件队列状态的通用 Agent 维护 Markdown LLM Wiki 工具集。 |
+| [`sillage`](https://github.com/xdlkc/sillage) | 零第三方依赖的 Python CLI，面向统一大模型网关提供纯文本输出指纹（字符 n-gram TF-IDF）与带 SHA-256 承诺的模型家族盲测识别。 |
 | [`uncle-bob-harness`](https://github.com/xdlkc/uncle-bob-harness) | 面向 DeepSeek Harness 的外部 TypeScript 状态机插件包，以宿主机确定性门禁驱动 `Specifier -> Coder -> Cleaner -> Hardener -> QA` 流水线。 |
 | [`deepseek-harness-explained`](https://github.com/xdlkc/deepseek-harness-explained) | 基于源码提交证据的 DeepSeek Harness（Cordis 运行时、Session Event Log、架构演化）深度技术拆解与无 Key 会话回放实验。 |
 | [`rock-marketplace`](https://github.com/xdlkc/rock-marketplace) · [`rock-agents`](https://github.com/xdlkc/rock-agents) · [`rock-cli-skills`](https://github.com/xdlkc/rock-cli-skills) | 面向 ROCK 沙箱与 Harbor 基准评测的统一 Claude Code 插件市场、`rock.sdk.agent` 专项调试插件及独立 `rockcli` 技能包。 |
