@@ -66,6 +66,7 @@ flowchart LR
 | [`AgentForge`](https://github.com/xdlkc/AgentForge) | 落地规约驱动开发（SDD）的 Agent Skills 工具包，提供六阶段工作流、EARS 需求模板与规约生成/校验脚本。 |
 | [`evan-llm-wiki`](https://github.com/xdlkc/evan-llm-wiki) | 基于 `codex exec` 与纯文件队列状态的通用 Agent 维护 Markdown LLM Wiki 工具集。 |
 | [`sillage`](https://github.com/xdlkc/sillage) | 零第三方依赖的 Python CLI，面向统一大模型网关提供纯文本输出指纹（字符 n-gram TF-IDF）与带 SHA-256 承诺的模型家族盲测识别。 |
+| [`keel`](https://github.com/xdlkc/keel) | 零依赖 Python 本地 Google Compute Engine 单机控制台，配套端到端 Outline Shadowsocks、Clash 订阅、Prometheus 与 Grafana TCP 双段可观测部署方案。 |
 | [`uncle-bob-harness`](https://github.com/xdlkc/uncle-bob-harness) | 面向 DeepSeek Harness 的外部 TypeScript 状态机插件包，以宿主机确定性门禁驱动 `Specifier -> Coder -> Cleaner -> Hardener -> QA` 流水线。 |
 | [`deepseek-harness-explained`](https://github.com/xdlkc/deepseek-harness-explained) | 基于源码提交证据的 DeepSeek Harness（Cordis 运行时、Session Event Log、架构演化）深度技术拆解与无 Key 会话回放实验。 |
 | [`rock-marketplace`](https://github.com/xdlkc/rock-marketplace) · [`rock-agents`](https://github.com/xdlkc/rock-agents) · [`rock-cli-skills`](https://github.com/xdlkc/rock-cli-skills) | 面向 ROCK 沙箱与 Harbor 基准评测的统一 Claude Code 插件市场、`rock.sdk.agent` 专项调试插件及独立 `rockcli` 技能包。 |
