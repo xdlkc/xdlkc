@@ -34,10 +34,11 @@ flowchart LR
 | [`shuttle`](https://github.com/xdlkc/shuttle) | Standalone local-first Rust background daemon polling GitHub Issues/PRs via `gh`, dispatching local coding agents (`pi`, `codex`, `opencode2`, `antigravity`, `grok`) through a recoverable queue, and publishing draft PRs via Git Data API. |
 | [`harness-swarm`](https://github.com/xdlkc/harness-swarm) | CLI (`hs`) and Codex plugin (Skill + MCP) dispatching 9 coding harnesses into isolated Git worktrees with cross-harness session history and unified global rules/skills symlinking. |
 
-### 2. Local-First Native Apps & Browser Extensions
+### 2. Local-First Native Apps, Mini-Programs & Browser Extensions
 
 | Repository | Description |
 | --- | --- |
+| [`sprout`](https://github.com/xdlkc/sprout) | **Sprout (安芽记)** — Offline-first native WeChat Mini-Program for first-year baby care, multi-photo moments, Apple Calendar-style summaries, WHO growth curves, and postpartum diet, paired with a multi-family RLS PostgreSQL backend and stateless Rust multimodal AI assistant. |
 | [`verba`](https://github.com/xdlkc/verba) | **Verba (言辞)** — Native macOS bilingual live subtitles (CoreAudio Process Tap + on-device speech recognition), structured meeting notes with fishbone diagrams, pinyin search & Obsidian sync via Rust + Loom. |
 | [`gloss`](https://github.com/xdlkc/gloss) | **Gloss (眉批)** — Lightweight Manifest V3 browser extension for layout-preserving bilingual webpage translation and a streaming AI reading, vision & writing sidebar. |
 | [`vestige`](https://github.com/xdlkc/vestige) | **Vestige (余痕)** — Native macOS menu bar clipboard history manager (`Swift`/`AppKit`) with global hotkey recall, fuzzy search, type filters, SQLite persistence & direct paste. |

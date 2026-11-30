@@ -34,10 +34,11 @@ flowchart LR
 | [`shuttle`](https://github.com/xdlkc/shuttle) | 独立的本地优先 Rust 后台服务，通过 `gh` 轮询 GitHub Issue/PR，经可恢复队列调度本机编程 Agent（`pi`、`codex`、`opencode2`、`antigravity`、`grok`）并通过 Git Data API 发布草稿 PR。 |
 | [`harness-swarm`](https://github.com/xdlkc/harness-swarm) | CLI（`hs`）与 Codex 插件（Skill + MCP），将 9 款主流编程 Harness 调度至独立 Git worktree 执行，支持跨 Harness 会话检索与全局规则/Skill 软链管理。 |
 
-### 2. 本地优先原生应用与浏览器扩展
+### 2. 本地优先原生应用、小程序与浏览器扩展
 
 | 仓库 | 简介 |
 | --- | --- |
+| [`sprout`](https://github.com/xdlkc/sprout) | **安芽记（Sprout）** — 离线优先的原生微信首年育儿手记小程序（喂养睡眠、多图成长记录、Apple 日历视图、WHO 生长曲线、月子餐与囤货管理），配套 PostgreSQL 行级隔离多家庭同步与无状态 Rust 多模态流式思考 AI 助手。 |
 | [`verba`](https://github.com/xdlkc/verba) | **言辞（Verba）** — 基于 Rust + Loom 的原生 macOS 实时双语字幕、鱼骨图会议纪要、拼音音近检索与 Obsidian 同步工具（CoreAudio Process Tap + 设备端语音识别）。 |
 | [`gloss`](https://github.com/xdlkc/gloss) | **眉批（Gloss）** — 轻量级 Manifest V3 浏览器扩展，支持不破排版的双语对照翻译与流式思考 AI 阅读、识图、写作侧边栏。 |
 | [`vestige`](https://github.com/xdlkc/vestige) | **余痕（Vestige）** — 原生 macOS 菜单栏剪贴板历史工具（`Swift`/`AppKit`），支持全局热键唤出、模糊搜索、类型筛选、SQLite 持久化与回车直贴。 |
