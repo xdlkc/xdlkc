@@ -7,6 +7,15 @@
 
 [技术博客](https://xdlkc.github.io) · [模型性价比榜单](https://xdlkc.github.io/models/) · [AIHOT 资讯看板](https://xdlkc.github.io/news/) · [wimness@163.com](mailto:wimness@163.com)
 
+## 从这里开始
+
+| 你想做什么 | 项目 |
+| --- | --- |
+| 在本机统一接入模型，查看调用记录 | [Loom](https://github.com/xdlkc/loom#readme) |
+| 让多个编程助手接力处理任务，核对交付结果 | [Trestle](https://github.com/xdlkc/trestle#readme) · [Nexus](https://github.com/xdlkc/nexus#readme) |
+| 阅读双语网页，或为会议生成双语字幕 | [Gloss](https://github.com/xdlkc/gloss#readme) · [Verba](https://github.com/xdlkc/verba#readme) |
+| 在 Blender 里查看西电南校区的三维场景和相机轨迹 | [长安光影](https://github.com/xdlkc/Xidian-Film/blob/main/README.zh-CN.md) |
+
 ---
 
 ## 整体架构与协作脉络
@@ -109,7 +118,7 @@ flowchart TB
 ---
 
 <details>
-<summary>更多 2026 年活跃项目（23 个仓库）</summary>
+<summary>更多 2026 年项目（13 个公开，10 个私有）</summary>
 
 ### Agent 编排与 ROCK / Harbor 工具链
 
@@ -117,10 +126,10 @@ flowchart TB
 | --- | --- |
 | [`harness-swarm`](https://github.com/xdlkc/harness-swarm) | 交互式 CLI 与 Codex 插件，将 9 款编程 Harness 调度至独立 Git worktree 并统一会话历史。 |
 | [`shuttle`](https://github.com/xdlkc/shuttle) | 本地后台守护进程，通过可恢复队列将 GitHub Issue 与 PR 自动分派给本地编程 Agent 并生成草稿 PR。 |
-| [`mini-codex`](https://github.com/xdlkc/mini-codex) | 独立实现的 Rust 编程智能体 CLI、终端界面与原生 macOS 桌面工作区，支持远程 SSH 与 MCP。 |
+| `mini-codex` （私有） | 独立实现的 Rust 编程智能体 CLI、终端界面与原生 macOS 桌面工作区，支持远程 SSH 与 MCP。 |
 | [`rock-marketplace`](https://github.com/xdlkc/rock-marketplace) | 面向 ROCK 沙箱、Harbor 基准评测与智能体调试的统一 Claude Code 插件套件。 |
 | [`rock-agents`](https://github.com/xdlkc/rock-agents) | 面向 ROCK Agent SDK 工作流与沙箱任务调试的专用 Claude Code 插件集。 |
-| [`rock-cli-skills`](https://github.com/xdlkc/rock-cli-skills) | 用于管理 ROCK 沙箱实例的独立 `rockcli` 技能与操作参考包。 |
+| `rock-cli-skills` （私有） | 用于管理 ROCK 沙箱实例的独立 `rockcli` 技能与操作参考包。 |
 
 ### 原生应用与浏览器效率工具
 
@@ -135,18 +144,18 @@ flowchart TB
 
 | 仓库 | 简介 |
 | --- | --- |
-| [`SkillHub`](https://github.com/xdlkc/SkillHub) | 本地 Web 版技能管理台，支持编目、检视、差异对比并向 73 款编程智能体一键同步技能。 |
+| `SkillHub` （私有） | 本地 Web 版技能管理台，支持编目、检视、差异对比并向 73 款编程智能体一键同步技能。 |
 | [`deepseek-harness-explained`](https://github.com/xdlkc/deepseek-harness-explained) | 基于提交记录的 DeepSeek Harness 架构拆解与无密钥会话回放实验（[阅读原文](https://xdlkc.github.io/deepseek-harness/)）。 |
-| [`uncle-bob-harness`](https://github.com/xdlkc/uncle-bob-harness) | 仓外运行的 TypeScript 有限状态机 Harness 插件，以分阶段质量门禁约束代码输出。 |
+| `uncle-bob-harness` （私有） | 仓外运行的 TypeScript 有限状态机 Harness 插件，以分阶段质量门禁约束代码输出。 |
 | [`notebooklm-workflow`](https://github.com/xdlkc/notebooklm-workflow) | 模块化 Google NotebookLM 自动化技能集，覆盖阅读导入、内容生成与演示文稿质检（[工程手记](https://xdlkc.github.io/2026/05/11/ai-book-attendant-notebooklm-workflow/)）。 |
 | [`evan-llm-wiki`](https://github.com/xdlkc/evan-llm-wiki) | 基于队列驱动的 Markdown 知识编译工具集，辅助智能体持续维护知识库（[阅读原文](https://xdlkc.github.io/2026/04/11/karpathy-llm-wiki-deep-dive/)）。 |
-| [`skill-dissector`](https://github.com/xdlkc/skill-dissector) | 从六个维度剖析其他 Agent Skill 工作机制的分析技能，严格区分实测事实与推测结论。 |
-| [`AgentForge`](https://github.com/xdlkc/AgentForge) | 规约驱动开发（SDD）技能包，内置结构化需求模板与自动校验脚本。 |
+| `skill-dissector` （私有） | 从六个维度剖析其他 Agent Skill 工作机制的分析技能，严格区分实测事实与推测结论。 |
+| `AgentForge` （私有） | 规约驱动开发（SDD）技能包，内置结构化需求模板与自动校验脚本。 |
 | [`save-and-summary-anything`](https://github.com/xdlkc/save-and-summary-anything) | 网页文章归档工具，自动保存干净的本地 Markdown、媒体素材与结构化摘要。 |
 | [`terminal-visual-qa`](https://github.com/xdlkc/terminal-visual-qa) | 面向 macOS 智能体工作流的隔离终端截图验收技能，不打断当前终端操作。 |
-| [`ai-video-production`](https://github.com/xdlkc/ai-video-production) | 多模型协作 AI 短片制作流水线，在生成视频前先行拦截分镜与脚本问题。 |
-| [`llm-texas-holdem`](https://github.com/xdlkc/llm-texas-holdem) | 支持多大模型与 CLI 智能体同桌对战的无限注德州扑克竞技场，附完整对局回放。 |
-| [`maoxuan`](https://github.com/xdlkc/maoxuan) | 提炼自经典文献的十项智能体分析与决策思维技能包。 |
-| [`ai-trading-clone`](https://github.com/xdlkc/ai-trading-clone) | 含 SVG 金融图表的策略广场与研报详情静态 React 界面复刻。 |
+| `ai-video-production` （私有） | 多模型协作 AI 短片制作流水线，在生成视频前先行拦截分镜与脚本问题。 |
+| `llm-texas-holdem` （私有） | 支持多大模型与 CLI 智能体同桌对战的无限注德州扑克竞技场，附完整对局回放。 |
+| `maoxuan` （私有） | 提炼自经典文献的十项智能体分析与决策思维技能包。 |
+| `ai-trading-clone` （私有） | 含 SVG 金融图表的策略广场与研报详情静态 React 界面复刻。 |
 
 </details>

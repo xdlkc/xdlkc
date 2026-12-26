@@ -7,6 +7,15 @@ Building local-first AI agent runtimes, an agent-first systems language, and nat
 
 [Blog](https://xdlkc.github.io) · [Models Leaderboard](https://xdlkc.github.io/models/) · [AIHOT News](https://xdlkc.github.io/news/) · [wimness@163.com](mailto:wimness@163.com)
 
+## Start here
+
+| What you want to do | Project |
+| --- | --- |
+| Route model requests locally and inspect traces | [Loom](https://github.com/xdlkc/loom#readme) |
+| Hand work between coding agents and verify delivery | [Trestle](https://github.com/xdlkc/trestle#readme) · [Nexus](https://github.com/xdlkc/nexus#readme) |
+| Read bilingual web pages or caption a meeting | [Gloss](https://github.com/xdlkc/gloss#readme) · [Verba](https://github.com/xdlkc/verba#readme) |
+| Explore Xidian University’s south campus and camera paths in Blender | [Xidian Film](https://github.com/xdlkc/Xidian-Film#readme) |
+
 ---
 
 ## How the Stack Fits Together
@@ -109,7 +118,7 @@ Long-form architecture teardowns, field memos, and audio companions are publishe
 ---
 
 <details>
-<summary>More 2026 Projects (23 repositories)</summary>
+<summary>More 2026 projects (13 public, 10 private)</summary>
 
 ### Agent Orchestration & Harbor / ROCK Tooling
 
@@ -117,10 +126,10 @@ Long-form architecture teardowns, field memos, and audio companions are publishe
 | --- | --- |
 | [`harness-swarm`](https://github.com/xdlkc/harness-swarm) | Interactive CLI and Codex plugin dispatching 9 coding harnesses into isolated Git worktrees with unified session history. |
 | [`shuttle`](https://github.com/xdlkc/shuttle) | Local background daemon routing GitHub issues and PRs to coding agents via a recoverable queue and draft PRs. |
-| [`mini-codex`](https://github.com/xdlkc/mini-codex) | Independent Rust coding agent CLI, terminal UI, and native macOS desktop workspace with remote SSH and MCP support. |
+| `mini-codex` *(private)* | Independent Rust coding agent CLI, terminal UI, and native macOS desktop workspace with remote SSH and MCP support. |
 | [`rock-marketplace`](https://github.com/xdlkc/rock-marketplace) | Unified Claude Code plugin bundle for ROCK sandboxes, Harbor benchmarks, and agent debugging. |
 | [`rock-agents`](https://github.com/xdlkc/rock-agents) | Specialized Claude Code plugins for ROCK Agent SDK workflows and sandbox job debugging. |
-| [`rock-cli-skills`](https://github.com/xdlkc/rock-cli-skills) | Standalone `rockcli` skill and reference guide for managing ROCK sandbox instances. |
+| `rock-cli-skills` *(private)* | Standalone `rockcli` skill and reference guide for managing ROCK sandbox instances. |
 
 ### Native Apps & Browser Utilities
 
@@ -135,18 +144,18 @@ Long-form architecture teardowns, field memos, and audio companions are publishe
 
 | Repository | Description |
 | --- | --- |
-| [`SkillHub`](https://github.com/xdlkc/SkillHub) | Local web registry for cataloging, inspecting, diffing, and syncing skills across 73 coding agents. |
+| `SkillHub` *(private)* | Local web registry for cataloging, inspecting, diffing, and syncing skills across 73 coding agents. |
 | [`deepseek-harness-explained`](https://github.com/xdlkc/deepseek-harness-explained) | Evidence-backed architectural teardown and keyless session replay of DeepSeek Harness ([Deep Dive](https://xdlkc.github.io/deepseek-harness/)). |
-| [`uncle-bob-harness`](https://github.com/xdlkc/uncle-bob-harness) | Out-of-tree TypeScript finite-state harness plugin enforcing staged code quality gates. |
+| `uncle-bob-harness` *(private)* | Out-of-tree TypeScript finite-state harness plugin enforcing staged code quality gates. |
 | [`notebooklm-workflow`](https://github.com/xdlkc/notebooklm-workflow) | Modular Google NotebookLM automation skills for reading, studio synthesis, and deck QA ([Write-up](https://xdlkc.github.io/2026/05/11/ai-book-attendant-notebooklm-workflow/)). |
 | [`evan-llm-wiki`](https://github.com/xdlkc/evan-llm-wiki) | Queue-driven Markdown knowledge compilation toolkit for coding agents ([Deep Dive](https://xdlkc.github.io/2026/04/11/karpathy-llm-wiki-deep-dive/)). |
-| [`skill-dissector`](https://github.com/xdlkc/skill-dissector) | Six-layer analytical skill that inspects how other Agent Skills work and verifies observed vs inferred behavior. |
-| [`AgentForge`](https://github.com/xdlkc/AgentForge) | Spec-Driven Development skill package with structured requirement templates and validation scripts. |
+| `skill-dissector` *(private)* | Six-layer analytical skill that inspects how other Agent Skills work and verifies observed vs inferred behavior. |
+| `AgentForge` *(private)* | Spec-Driven Development skill package with structured requirement templates and validation scripts. |
 | [`save-and-summary-anything`](https://github.com/xdlkc/save-and-summary-anything) | Web article archiver saving clean local Markdown, media, and structured summaries. |
 | [`terminal-visual-qa`](https://github.com/xdlkc/terminal-visual-qa) | Isolated terminal screenshot verification skill for macOS agent workflows. |
-| [`ai-video-production`](https://github.com/xdlkc/ai-video-production) | Multi-model short-film pipeline engineered to catch storyboard errors before video generation. |
-| [`llm-texas-holdem`](https://github.com/xdlkc/llm-texas-holdem) | Multi-LLM and CLI-agent No-Limit Texas Hold'em arena with full replay logs. |
-| [`maoxuan`](https://github.com/xdlkc/maoxuan) | Ten analytical and strategic thinking skills for AI agents distilled from classic essays. |
-| [`ai-trading-clone`](https://github.com/xdlkc/ai-trading-clone) | Static React strategy plaza and research dashboard UI replica with SVG financial charts. |
+| `ai-video-production` *(private)* | Multi-model short-film pipeline engineered to catch storyboard errors before video generation. |
+| `llm-texas-holdem` *(private)* | Multi-LLM and CLI-agent No-Limit Texas Hold'em arena with full replay logs. |
+| `maoxuan` *(private)* | Ten analytical and strategic thinking skills for AI agents distilled from classic essays. |
+| `ai-trading-clone` *(private)* | Static React strategy plaza and research dashboard UI replica with SVG financial charts. |
 
 </details>
